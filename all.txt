@@ -74,6 +74,8 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
+https://tr.burnabyhighstar.com:443/announce
+
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
@@ -129,6 +131,8 @@ udp://evan.im:6969/announce
 udp://exodus.desync.com:6969/announce
 
 udp://explodie.org:6969/announce
+
+udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
@@ -213,10 +217,6 @@ udp://tracker.evergarden.uk:1914/announce
 udp://tracker.farted.net:6969/announce
 
 udp://tracker.filemail.com:6969/announce
-
-udp://tracker.flatuslifir.is:6969/announce
-
-udp://tracker.fnix.net:6969/announce
 
 udp://tracker.gmi.gd:6969/announce
 
