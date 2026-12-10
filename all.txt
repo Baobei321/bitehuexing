@@ -48,6 +48,8 @@ http://tracker.qu.ax:6969/announce
 
 http://tracker.renfei.net:8080/announce
 
+http://tracker.xn--djrq4gl4hvoi.top:80/announce
+
 http://tracker.zhuqiy.dgj055.icu:80/announce
 
 http://tracker1.itzmx.com:8080/announce
@@ -73,10 +75,6 @@ https://t.213891.xyz:443/announce
 https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
-
-https://tr.abir.ga:443/announce
-
-https://tr.burnabyhighstar.com:443/announce
 
 https://tr.nyacat.pw:443/announce
 
@@ -108,6 +106,8 @@ https://tracker.yume-hatsuyuki.moe:443/announce
 
 https://tracker1.520.jp:443/announce
 
+https://tycho.sytes.net:443/announce
+
 udp://52.58.128.163:6969/announce
 
 udp://93.158.213.92:6969/announce
@@ -127,8 +127,6 @@ udp://archive.torrentonline.cc:42069/announce
 udp://bittorrent-tracker.e-n-c-r-y-p-t.net:1337/announce
 
 udp://discover.curiousfacts.blog:6969/announce
-
-udp://edgev.duckdns.org:6969/announce
 
 udp://evan.im:6969/announce
 
@@ -196,8 +194,6 @@ udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
 
-udp://tracker.23794.top:6969/announce
-
 udp://tracker.alt.cx:6969/announce
 
 udp://tracker.bittor.pw:1337/announce
@@ -207,8 +203,6 @@ udp://tracker.bunk.im:6969/announce
 udp://tracker.cn.nyaa.net:6969/announce
 
 udp://tracker.corpscorp.online:80/announce
-
-udp://tracker.cyberia.is:6969/announce
 
 udp://tracker.dler.com:6969/announce
 
