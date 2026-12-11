@@ -28,8 +28,6 @@ udp://hidden.torrentonline.cc:42069/announce
 
 udp://ipv4announce.sktorrent.eu:6969/announce
 
-udp://ipv6.govt.hu:6969/announce
-
 udp://kolankoalastree.newtrackon.co.nz:1337/announce
 
 udp://mail.segso.net:6969/announce
@@ -83,6 +81,8 @@ udp://tr4ck3r.duckdns.org:6969/announce
 udp://tracker-udp.gbitt.info:80/announce
 
 udp://tracker.004430.xyz:1337/announce
+
+udp://tracker.23794.top:6969/announce
 
 udp://tracker.alt.cx:6969/announce
 
