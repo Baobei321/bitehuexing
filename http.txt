@@ -64,6 +64,8 @@ https://1.tracker.eu.org:443/announce
 
 https://1337.abcvg.info:443/announce
 
+https://edgev.duckdns.org:443/announce
+
 https://ht.therarbg.to:443/announce
 
 https://open.ftorrent.com:443/announce
@@ -74,23 +76,17 @@ https://t1.hloli.org:443/announce
 
 https://tr.abiir.top:443/announce
 
-https://tr.burnabyhighstar.com:443/announce
-
 https://tr.nyacat.pw:443/announce
 
 https://track3r.site:443/announce
 
 https://tracker.7471.top:443/announce
 
-https://tracker.aburaya.live:443/announce
-
 https://tracker.augrains.com:443/announce
 
 https://tracker.foreverpirates.co:443/announce
 
 https://tracker.gcrenwp.top:443/announce
-
-https://tracker.jdx3.org:443/announce
 
 https://tracker.kuroy.me:443/announce
 
