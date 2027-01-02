@@ -10,8 +10,6 @@ http://bt1.archive.org:6969/announce
 
 http://bt2.archive.org:6969/announce
 
-http://freepbx-saltocasa.ddns.net:19000/announce
-
 http://nyaa.tracker.wf:7777/announce
 
 http://open.tracker.cl:1337/announce
@@ -25,6 +23,8 @@ http://static.nyap2p.com:8080/announce
 http://t.overflow.biz:6969/announce
 
 http://torrentsmd.com:8080/announce
+
+http://tr.highstar.shop:80/announce
 
 http://tr.nyacat.pw:80/announce
 
@@ -59,6 +59,8 @@ http://tracker1.itzmx.com:8080/announce
 http://tracker2.dler.org:80/announce
 
 http://tracker2.itzmx.com:6961/announce
+
+http://www.all4nothin.net:80/announce.php
 
 http://www.wareztorrent.com:80/announce
 
